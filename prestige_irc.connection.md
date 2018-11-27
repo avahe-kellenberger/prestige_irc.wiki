@@ -15,7 +15,7 @@
 
 | **Link** | **Description** |
 --------------|--------------|
-| [connect]() | Connect to a server.
+| [connect](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#connectionconnect) | Connect to a server.
 | [connect_socket]() | Connect to a server using the given socket.
 | [disconnect]() | Disconnects from the server.
 | [is_connection_alive]() | Checks if connection is still live.
