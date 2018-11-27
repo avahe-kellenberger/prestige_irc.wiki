@@ -4,7 +4,7 @@
 
 Use the table below to see the documentation pages for each module.
 
-| Modules |
+| **Modules** |
 ------------ |
 | [commands]()
 | [connection]()
