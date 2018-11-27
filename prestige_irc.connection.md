@@ -37,9 +37,9 @@ connect(self, ip_address, port, timeout=None)
 
 **Parameters**
 
-| Parameter | Description |
-|---------------|-------------|
-| ip_address: **str** | The IP address of the server.
-| port: **int** | The port number to bind to.
-| timeout: **int\|None** | The number of seconds to wait to stop attempting to connect if a connection has not yet been made. Default value is None.
+| Parameter | Type | Description |
+|-----------|:----:|-------------|
+| ip_address | **str** | The IP address of the server.
+| port | **int** | The port number to bind to.
+| timeout | **int\|None** | The number of seconds to wait to stop attempting to connect if a connection has not yet been made. Default value is None.
 
