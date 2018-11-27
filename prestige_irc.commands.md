@@ -4,7 +4,7 @@
 --------------|
 | [Commands](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.commands#class-commands)
 
-# Class: [Commands](https://github.com/avahe-kellenberger/prestige_irc/blob/master/prestige_irc/commands.py#L1)
+# Class: [Commands](https://github.com/avahe-kellenberger/prestige_irc/blob/master/prestige_irc/commands.py)
 
 ## Description:
 
@@ -14,7 +14,7 @@
 **[https://en.wikipedia.org/wiki/List_of_Internet_Relay_Chat_commands](https://en.wikipedia.org/wiki/List_of_Internet_Relay_Chat_commands)**
 
 ## Global Variables
-| [Link](https://github.com/avahe-kellenberger/prestige_irc/blob/master/prestige_irc/commands.py#L1) |
+| [Link](https://github.com/avahe-kellenberger/prestige_irc/blob/master/prestige_irc/commands.py) |
 -----------------------|
 |     ADMIN
 |     AWAY
