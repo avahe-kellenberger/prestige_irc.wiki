@@ -22,6 +22,7 @@
 | [send_data]() | Sends bytes across the connection.
 | [send]() | Helper function; sends a string across the connection as bytes.
 
+***
 
 ### Connection#connect
 
