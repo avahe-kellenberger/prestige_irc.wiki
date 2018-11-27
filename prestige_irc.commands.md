@@ -2,7 +2,7 @@
 
 | **Classes** |
 --------------|
-| [Commands]()
+| [Commands](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.commands#global-variables)
 
 # Class: [Commands](https://github.com/avahe-kellenberger/prestige_irc/blob/master/prestige_irc/commands.py#L1)
 
