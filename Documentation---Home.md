@@ -47,6 +47,7 @@ See the code documentation for details.
 ## Sending messages and IRC commands:
 
 Most commands are supported by the API by default, and are placed in [IRCConnection]().
+
 [Commands](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.commands) are prefixed with `cmd_`, such as `cmd_privmsg`, `cmd_join`, and `cmd_kick`.
 
 These preset commands will handle the message formatting that the IRC server requires, with documentation reflecting the RFC.
