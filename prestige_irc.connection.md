@@ -22,7 +22,7 @@
 
 ***
 
-### Connection#connect
+### Connection.**connect**
 
 **Description:**
 
