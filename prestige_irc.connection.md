@@ -22,19 +22,19 @@
 
 ***
 
-### _def connect_
+### **_def connect_**
 
-**Description:**
+Description:
 
     Connect to a server.
 
-**Signature:**
+Signature:
 
 ```python
 connect(self, ip_address, port, timeout=None)
 ```
 
-**Parameters**
+Parameters
 
 | Parameter | Type | Description |
 |-----------|:----:|-------------|
