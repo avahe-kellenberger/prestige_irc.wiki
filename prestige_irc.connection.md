@@ -13,8 +13,8 @@
 
 | **Link** | **Description** |
 --------------|--------------|
-| [connect](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#connectionconnect) | Connect to a server.
-| [connect_socket]() | Connect to a server using the given socket.
+| [connect](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-connect) | Connect to a server.
+| [connect_socket](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-connect_socket) | Connect to a server using the given socket.
 | [disconnect]() | Disconnects from the server.
 | [is_connection_alive]() | Checks if connection is still live.
 | [send_data]() | Sends bytes across the connection.
