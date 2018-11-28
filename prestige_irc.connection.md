@@ -22,7 +22,7 @@
 
 ***
 
-### _connect_
+### _def connect_
 
 **Description:**
 
