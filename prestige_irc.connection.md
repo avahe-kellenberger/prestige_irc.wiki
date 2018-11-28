@@ -7,8 +7,6 @@
 
 # Class: [Connection](https://github.com/avahe-kellenberger/prestige_irc/blob/master/prestige_irc/connection.py#L5)
 
-## Description:
-
 **A class for basic generic connectivity.**
 
 ## Functions
