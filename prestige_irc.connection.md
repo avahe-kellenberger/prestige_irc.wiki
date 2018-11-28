@@ -42,8 +42,33 @@ connect(self, ip_address, port, timeout=None)
 |:----:|-------------|
 | bool | If the connection was successfully established.
 
+***
 
+### **_def connect\_socket_**
 
+    Connect to a server using the given socket.
+
+```python
+connect_socket(self, sock, ip_address, port)
+```
+
+| Parameter | Type | Description |
+|-----------|:----:|-------------|
+| sock | socket | The unconnected socket with which to establish the connection.
+| ip_address | str | The IP address of the server.
+| port | int | The port number to bind to.
+
+**Returns:**
+
+| Type | Description |
+|:----:|-------------|
+| bool | If the connection was successfully established.
+
+**Throws:**
+
+| Type | Reason |
+|:----:|-------------|
+| socket.error | If a connection could not be made.
 
 
 
