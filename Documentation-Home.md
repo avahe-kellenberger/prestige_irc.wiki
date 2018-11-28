@@ -7,7 +7,7 @@ Use the table below to see the documentation pages for each module.
 | **Modules** |
 ------------ |
 | [commands](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.commands)
-| [connection]()
+| [connection](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection)
 | [irc_connection]()
 | [message]()
 
