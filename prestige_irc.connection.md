@@ -166,7 +166,7 @@ remove_listener(self, listener)
 
 ***
 
-### **_def _process_data_**
+### **_def \_process_data_**
 
     Processes the bytes received by the server.
 
@@ -186,7 +186,7 @@ _process_data(self, data)
 
 ***
 
-### **_def __dispatch_listeners_**
+### **_def \_\_dispatch_listeners_**
 
     Dispatches the listeners waiting for the object.
 
@@ -200,7 +200,7 @@ __dispatch_listeners(self, obj)
 
 ***
 
-### **_def __listen_**
+### **_def \_\_listen_**
 
     Listens to incoming data from the socket.
 
