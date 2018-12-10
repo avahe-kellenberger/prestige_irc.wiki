@@ -85,6 +85,7 @@ connect_socket(self, sock, ip_address, port)
 ```python
 disconnect(self)
 ```
+
 **Returns:**
 
 | Type | Description |
@@ -148,3 +149,65 @@ add_listener(self, listener)
 | Parameter | Type | Description |
 |-----------|:----:|-------------|
 | listener |  | A function which accepts an object which is created from Connection._process_data(bytes), which is called each time data is received from the server.
+
+***
+
+### **_def remove_listener_**
+
+    Removes a listener from the connection.
+
+```python
+remove_listener(self, listener)
+```
+
+| Parameter | Type | Description |
+|-----------|:----:|-------------|
+| listener |  | A function which accepts an object which is created from Connection._process_data(bytes), which is called each time data is received from the server.
+
+***
+
+### **_def _process_data_**
+
+    Processes the bytes received by the server.
+
+```python
+_process_data(self, data)
+```
+
+| Parameter | Type | Description |
+|-----------|:----:|-------------|
+| data | bytes | Processes the bytes received by the server.
+
+**Returns:**
+
+| Type | Description |
+|:----:|-------------|
+| object | An object used by the listeners.
+
+***
+
+### **_def __dispatch_listeners_**
+
+    Dispatches the listeners waiting for the object.
+
+```python
+__dispatch_listeners(self, obj)
+```
+
+| Parameter | Type | Description |
+|-----------|:----:|-------------|
+| obj | object | The object to send to the listeners.
+
+***
+
+### **_def __listen_**
+
+    Listens to incoming data from the socket.
+
+```python
+__listen(self, buffer_size=4096)
+```
+
+| Parameter | Type | Description |
+|-----------|:----:|-------------|
+| buffer_size | int | The number of bytes for the socket to receive. Default value is `4096`.
