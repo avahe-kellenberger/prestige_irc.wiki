@@ -91,9 +91,33 @@ disconnect(self)
 |:----:|-------------|
 | bool | If the connection was successfully terminated.
 
+***
 
+### **_def is_connection_alive_**
 
+    Checks if connection is still live.
 
+```python
+is_connection_alive(self)
+```
+**Returns:**
 
+| Type | Description |
+|:----:|-------------|
+| bool | If the connection is currently connected.
+
+***
+
+### **_def send_data_**
+
+    Sends bytes across the connection.
+
+```python
+send_data(self, data)
+```
+
+| Parameter | Type | Description |
+|-----------|:----:|-------------|
+| data | bytes | The bytes to send.
 
 
