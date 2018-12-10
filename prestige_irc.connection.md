@@ -39,7 +39,7 @@ connect(self, ip_address, port, timeout=None)
 |-----------|:----:|-------------|
 | ip_address | str | The IP address of the server.
 | port | int | The port number to bind to.
-| timeout | int\|None | The number of seconds to wait to stop attempting to connect if a connection has not yet been made. Default value is None.
+| timeout | int\|None | The number of seconds to wait to stop attempting to connect if a connection has not yet been made. Default value is `None`.
 
 **Returns:**
 
@@ -134,7 +134,7 @@ send(self, message, crlf_ending=True)
 | Parameter | Type | Description |
 |-----------|:----:|-------------|
 | message | str | The message to send across the connection.
-| crlf_ending | bool | If the method should ensure the message ends with CR-LF. Default value is True.
+| crlf_ending | bool | If the method should ensure the message ends with `CR-LF`. Default value is `True`.
 
 ***
 
