@@ -15,15 +15,15 @@
 --------------|--------------|
 | [connect](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-connect) | Connect to a server.
 | [connect_socket](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-connect_socket) | Connect to a server using the given socket.
-| [disconnect]() | Disconnects from the server.
-| [is_connection_alive]() | Checks if connection is still live.
-| [send_data]() | Sends bytes across the connection.
-| [send]() | Helper function; sends a string across the connection as bytes.
-| [add_listener]() | Adds a listener to the connection.
-| [remove_listener]() | Removes a listener from the connection.
-| [_process_data]() | Processed the bytes received by the server.
-| [__dispatch_listeners]() | Dispatches the listeners waiting for the object
-| [__listen]() | Listens to incoming data from the socket.
+| [disconnect](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-disconnect) | Disconnects from the server.
+| [is_connection_alive](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-is_connection_alive) | Checks if connection is still live.
+| [send_data](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-send_data) | Sends bytes across the connection.
+| [send](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-send) | Helper function; sends a string across the connection as bytes.
+| [add_listener](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-add_listener) | Adds a listener to the connection.
+| [remove_listener](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-remove_listener) | Removes a listener from the connection.
+| [_process_data](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#_def-process_data) | Processed the bytes received by the server.
+| [__dispatch_listeners](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#_def-_dispatch_listeners) | Dispatches the listeners waiting for the object
+| [__listen](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#_def-_listen) | Listens to incoming data from the socket.
 
 ***
 
