@@ -120,4 +120,20 @@ send_data(self, data)
 |-----------|:----:|-------------|
 | data | bytes | The bytes to send.
 
+***
+
+### **_def send_**
+
+    Helper function; sends a string across the connection as bytes.
+
+```python
+send(self, message, crlf_ending=True)
+```
+
+| Parameter | Type | Description |
+|-----------|:----:|-------------|
+| message | str | The message to send across the connection.
+| crlf_ending | bool | If the method should ensure the message ends with CR-LF. Default value is True.
+
+***
 
