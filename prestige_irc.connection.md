@@ -137,3 +137,14 @@ send(self, message, crlf_ending=True)
 
 ***
 
+### **_def add_listener_**
+
+    Adds a listener to the connection.
+
+```python
+add_listener(self, listener)
+```
+
+| Parameter | Type | Description |
+|-----------|:----:|-------------|
+| listener |  | A function which accepts an object which is created from Connection._process_data(bytes), which is called each time data is received from the server.
