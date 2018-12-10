@@ -71,6 +71,21 @@ connect_socket(self, sock, ip_address, port)
 | socket.error | If a connection could not be made.
 
 
+***
+
+### **_def disconnect_**
+
+    Disconnects from the server.
+
+```python
+disconnect(self)
+```
+**Returns:**
+
+| Type | Description |
+|:----:|-------------|
+| bool | If the connection was successfully terminated.
+
 
 
 
