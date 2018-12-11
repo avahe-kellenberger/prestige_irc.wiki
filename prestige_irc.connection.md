@@ -235,7 +235,7 @@ __listen(self, buffer_size=4096)
 
 | **Link** | **Description** |
 --------------|--------------|
-| [__init__]() | Creates the listener.
+| [__init__](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-__init__-1) | Creates the listener.
 | [accept](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-accept) | Calls the `message_filter` parameter passed into the constructor.
 | [receive](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-receive) | Calls the `receive` parameter passed into the constructor.
 
@@ -246,7 +246,7 @@ __listen(self, buffer_size=4096)
     Creates the listener.
 
 ```python
-def __init__(self, receive, message_filter=None)
+__init__(self, receive, message_filter=None)
 ```
 
 | Parameter | Type | Description |
