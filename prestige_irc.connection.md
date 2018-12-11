@@ -13,7 +13,7 @@
 
 | **Link** | **Description** |
 --------------|--------------|
-| [__init__]()
+| [__init__]() | Readies a connection to a server at a specific port, and keeps the connection alive.
 | [connect](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-connect) | Connect to a server.
 | [connect_socket](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-connect_socket) | Connect to a server using the given socket.
 | [disconnect](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-disconnect) | Disconnects from the server.
