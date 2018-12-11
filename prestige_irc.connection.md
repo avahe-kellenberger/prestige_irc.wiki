@@ -13,7 +13,7 @@
 
 | **Link** | **Description** |
 --------------|--------------|
-| [__init__]() | Readies a connection to a server at a specific port, and keeps the connection alive.
+| [__init__](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-__init__) | Readies a connection to a server at a specific port, and keeps the connection alive.
 | [connect](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-connect) | Connect to a server.
 | [connect_socket](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-connect_socket) | Connect to a server using the given socket.
 | [disconnect](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-disconnect) | Disconnects from the server.
@@ -235,8 +235,24 @@ __listen(self, buffer_size=4096)
 
 | **Link** | **Description** |
 --------------|--------------|
+| [__init__]() | Creates the listener.
 | [accept](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-accept) | Calls the `message_filter` parameter passed into the constructor.
 | [receive](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-receive) | Calls the `receive` parameter passed into the constructor.
+
+***
+
+### **_def \_\_init\_\__**
+
+    Creates the listener.
+
+```python
+def __init__(self, receive, message_filter=None)
+```
+
+| Parameter | Type | Description |
+|-----------|:----:|-------------|
+| receive | (Connection, object) -> None | A method which takes a message as a parameter. This should only be called after message_filter returns True.
+| message_filter | (Connection, object|None) -> bool | A method which takes a connection and a message as parameters, and returns if the message should be accepted or not. If the `message_filter` is `None`, all messages will be accepted and passed to `receive`. Default value of `message_filter` is `None`.
 
 ***
 
