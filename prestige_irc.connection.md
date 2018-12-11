@@ -13,6 +13,7 @@
 
 | **Link** | **Description** |
 --------------|--------------|
+| [__init__]()
 | [connect](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-connect) | Connect to a server.
 | [connect_socket](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-connect_socket) | Connect to a server using the given socket.
 | [disconnect](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-disconnect) | Disconnects from the server.
@@ -24,6 +25,16 @@
 | [_process_data](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#_def-process_data) | Processed the bytes received by the server.
 | [__dispatch_listeners](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#_def-_dispatch_listeners) | Dispatches the listeners waiting for the object
 | [__listen](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#_def-_listen) | Listens to incoming data from the socket.
+
+***
+
+### **_def \_\_init\_\__**
+
+    Readies a connection to a server at a specific port, and keeps the connection alive.
+
+```python
+__init__(self)
+```
 
 ***
 
