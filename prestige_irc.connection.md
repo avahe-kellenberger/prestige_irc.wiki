@@ -252,7 +252,7 @@ def __init__(self, receive, message_filter=None)
 | Parameter | Type | Description |
 |-----------|:----:|-------------|
 | receive | (Connection, object) -> None | A method which takes a message as a parameter. This should only be called after message_filter returns True.
-| message_filter | (Connection, object|None) -> bool | A method which takes a connection and a message as parameters, and returns if the message should be accepted or not. If the `message_filter` is `None`, all messages will be accepted and passed to `receive`. Default value of `message_filter` is `None`.
+| message_filter | (Connection, object\|None) -> bool | A method which takes a connection and a message as parameters, and returns if the message should be accepted or not. If the `message_filter` is `None`, all messages will be accepted and passed to `receive`. Default value of `message_filter` is `None`.
 
 ***
 
