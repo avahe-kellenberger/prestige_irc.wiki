@@ -3,7 +3,7 @@
 | **Classes** |
 --------------|
 | [Connection](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#class-connection)
-| [MessageListener](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#class-message-listener)
+| [MessageListener](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#class-messagelistener)
 
 # Class: [Connection](https://github.com/avahe-kellenberger/prestige_irc/blob/master/prestige_irc/connection.py#L5)
 
@@ -224,8 +224,8 @@ __listen(self, buffer_size=4096)
 
 | **Link** | **Description** |
 --------------|--------------|
-| [accept]() | Calls the `message_filter` parameter passed into the constructor.
-| [receive]() | Calls the `receive` parameter passed into the constructor.
+| [accept](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-accept) | Calls the `message_filter` parameter passed into the constructor.
+| [receive](https://github.com/avahe-kellenberger/prestige_irc/wiki/prestige_irc.connection#def-receive) | Calls the `receive` parameter passed into the constructor.
 
 ***
 
