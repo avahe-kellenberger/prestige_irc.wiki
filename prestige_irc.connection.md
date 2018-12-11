@@ -212,11 +212,13 @@ __listen(self, buffer_size=4096)
 |-----------|:----:|-------------|
 | buffer_size | int | The number of bytes for the socket to receive. Default value is `4096`.
 
+***
+
 # Class: [MessageListener](https://github.com/avahe-kellenberger/prestige_irc/blob/master/prestige_irc/connection.py#L219)
 
-**Listens for messages, and uses a filter to determine if the message should be accepted by the listener.
+**Listens for messages, and uses a filter to determine if the message should be accepted by the listener.**
 
-If the message should be accepted, the implementation should then call MessageListener.receive.**
+**If the message should be accepted, the implementation should then call MessageListener.receive.**
 
 ## Functions
 
@@ -227,7 +229,7 @@ If the message should be accepted, the implementation should then call MessageLi
 
 ***
 
-### **_accept_**
+### **_def accept_**
 
     Calls the `message_filter` parameter passed into the constructor.
 
@@ -248,7 +250,7 @@ accept(self, connection, message)
 
 ***
 
-### **_receive_**
+### **_def receive_**
 
     Calls the `receive` parameter passed into the constructor.
 
